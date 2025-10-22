@@ -3218,3 +3218,8 @@
 - Place: Hyderabad, Telangana, India
 - Bio: First year cs student
 - GitHub: [AnjanaKamle](https://github.com/AnjanaKamle)
+
+#### Name: [Rohit salve](https://github.com/RohitSalv)
+- Place: Chandrapur, Maharashtra, India
+- Bio: Aspiring Developer and Open Source Enthusiast
+- GitHub: [Rohit salve](https://github.com/RohitSalv)
